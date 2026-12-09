@@ -23,9 +23,9 @@ async def on_abutton_D3_pressed():
   await robot.backward_for(5, unit=CM, then=BRAKE)
 
   motor6.run(100)
-  await asleep_ms(800)
+  await asleep_ms(1000)
 
-  for count3 in range(5):
+  for count3 in range(10):
     servo3.spin(60)
     await asleep_ms(600)   
     servo3.spin(0)
