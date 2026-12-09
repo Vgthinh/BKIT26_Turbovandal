@@ -8,7 +8,7 @@ from yolo_uno import *
 async def on_abutton_D3_pressed():
   robot.speed(40, min_speed=40)
   await robot.backward_for(13, unit=CM, then=BRAKE)
-  motor5.run(50)  # Bật rulo cuộn bóng
+  motor5.run(50)
   for count in range(4):
     await robot.backward_for(4, unit=CM, then=BRAKE)
   await robot.forward_for(5, unit=CM, then=BRAKE)
